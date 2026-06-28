@@ -1,0 +1,6 @@
+{
+  "name": "ก้าวจิตอาสา (Good Deed Hub)",
+  "description": "ระบบสมองกลอัจฉริยะ (Core AI Engine) ประจำเว็บแอปพลิเคชัน ก้าวจิตอาสา เพื่อช่วยบำเพ็ญสาธารณประโยชน์สำหรับอาสาสมัครและหน่วยงาน",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
